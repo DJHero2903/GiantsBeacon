@@ -1,2 +1,2 @@
-hidapi==0.15.0
+hidapi==0.16.0
 Cython==3.3.2
